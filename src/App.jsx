@@ -1,44 +1,44 @@
-import "./App.css";
+import React from "react";
 import CardList from "./components/CardList/CardList";
 
 const cardsData = [
   {
     id: 1,
-    title: "Прогулянка",
-    description: "Просторий пейзаж для відпочинку на природі.",
-    image: "https://images.unsplash.com/photo-1506748686214-e9df14d4d9d0?w=400&h=300&fit=crop"
+    title: "Лісова прогулянка",
+    description: "Затишний лісовий пейзаж для відпочинку на природі.",
+    image: "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=400&q=80"
   },
   {
     id: 2,
     title: "Місто вночі",
     description: "Нічне місто з яскравими вогнями та неймовірною атмосферою.",
-    image: "https://images.unsplash.com/photo-1514565131-fce0801e5785?w=400&h=300&fit=crop"
+    image: "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=400&q=80"
   },
   {
     id: 3,
     title: "Гірський пейзаж",
     description: "Краєвид величних гір під яскравим сонячним небом.",
-    image: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=400&h=300&fit=crop"
+    image: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=400&q=80"
   },
   {
     id: 4,
     title: "Морський берег",
     description: "Спокійний пляж із чистою водою та м'яким піском.",
-    image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=400&h=300&fit=crop"
+    image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=400&q=80"
   },
   {
     id: 5,
     title: "Захід сонця",
     description: "Романтичний захід сонця, що фарбує небо у дивовижні кольори.",
-    image: "https://images.unsplash.com/photo-1444090542259-0af8fa96557e?w=400&h=300&fit=crop"
+    image: "https://images.unsplash.com/photo-1475924156734-496f6cac6ec1?auto=format&fit=crop&w=400&q=80"
   }
 ];
 
 function App() {
   return (
-    <div className="App">
-      <h1 style={{ textAlign: "center", marginTop: "20px", color: "#1e293b" }}>
-        Галерея пейзажів (Props & Maps)
+    <div className="bg-slate-50 min-h-screen py-10">
+      <h1 className="text-3xl font-extrabold text-center text-slate-800 mb-4">
+        Галерея пейзажів (Tailwind CSS)
       </h1>
       <CardList cards={cardsData} />
     </div>
